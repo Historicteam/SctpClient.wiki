@@ -20,24 +20,20 @@ sc-дуга принадлежности | ```ScConnector.ARC_ACCESS``` | ![][sc
 переменная негативная стационарная sc-дуга принадлежности | ```ScConnector.ARC_ACCESS_NEG_PERM_VAR``` | ![][scg_edge_var_neg_perm]
 константная нечеткая стационарная sc-дуга принадлежности | ```ScConnector.ARC_ACCESS_FUZ_PERM_CONST``` | ![][scg_edge_const_fuz_perm]
 переменная нечеткая стационарная sc-дуга принадлежности | ```ScConnector.ARC_ACCESS_FUZ_PERM_VAR``` | ![][scg_edge_var_fuz_perm]
-константная позитивная нестационарная sc-дуга принадлежности | ```ScConnector.ARC_ACCESS_POS_TEMP_CONST``` | ![][scg_edge_const_pos_term]
-переменная позитивная нестационарная sc-дуга принадлежности | ```ScConnector.ARC_ACCESS_POS_TEMP_VAR``` | ![][scg_edge_var_pos_term]
-константная негативная нестационарная sc-дуга принадлежности | ```ScConnector.ARC_ACCESS_NEG_TEMP_CONST``` | ![][scg_edge_const_neg_term]
-переменная негативная нестационарная sc-дуга принадлежности | ```ScConnector.ARC_ACCESS_NEG_TEMP_VAR``` | ![][scg_edge_var_neg_term]
-константная нечеткая нестационарная sc-дуга принадлежности | ```ScConnector.ARC_ACCESS_FUZ_TEMP_CONST``` | ![][scg_edge_const_fuz_term]
-переменная нечеткая нестационарная sc-дуга принадлежности | ```ScConnector.ARC_ACCESS_FUZ_TEMP_VAR``` | ![][scg_edge_var_fuz_term]
+константная позитивная нестационарная sc-дуга принадлежности | ```ScConnector.ARC_ACCESS_POS_TEMP_CONST``` | ![][scg_edge_const_pos_temp]
+переменная позитивная нестационарная sc-дуга принадлежности | ```ScConnector.ARC_ACCESS_POS_TEMP_VAR``` | ![][scg_edge_var_pos_temp]
+константная негативная нестационарная sc-дуга принадлежности | ```ScConnector.ARC_ACCESS_NEG_TEMP_CONST``` | ![][scg_edge_const_neg_temp]
+переменная негативная нестационарная sc-дуга принадлежности | ```ScConnector.ARC_ACCESS_NEG_TEMP_VAR``` | ![][scg_edge_var_neg_temp]
+константная нечеткая нестационарная sc-дуга принадлежности | ```ScConnector.ARC_ACCESS_FUZ_TEMP_CONST``` | ![][scg_edge_const_fuz_temp]
+переменная нечеткая нестационарная sc-дуга принадлежности | ```ScConnector.ARC_ACCESS_FUZ_TEMP_VAR``` | ![][scg_edge_var_fuz_temp]
 
 ### Sc-элементы, не являющиеся sc-коннекторами
 
 Синтаксический тип sc-элемента | Запись в реализации SctpClient-а | SCg-представление
 --- | --- | ---
-sc-узел | ```java
-ScNode._
-``` | ![][scg_node]
-константный sc-узел | ```java
-ScNode.CONST``` | ![][scg_node_const]
-переменный sc-узел | ```java 
-ScNode.VAR``` | ![][scg_node_var]
+sc-узел | ```ScNode._``` | ![][scg_node]
+константный sc-узел | ```ScNode.CONST``` | ![][scg_node_const]
+переменный sc-узел | ```ScNode.VAR``` | ![][scg_node_var]
 
 
 
@@ -56,12 +52,12 @@ ScNode.VAR``` | ![][scg_node_var]
 [scg_edge_var_neg_perm]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_edge_var_neg_perm.png
 [scg_edge_const_fuz_perm]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_edge_const_fuz_perm.png
 [scg_edge_var_fuz_perm]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_edge_var_fuz_perm.png
-[scg_edge_const_pos_term]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_edge_const_pos_term.png
-[scg_edge_var_pos_term]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_edge_var_pos_term.png
-[scg_edge_const_neg_term]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_edge_const_neg_term.png
-[scg_edge_var_neg_term]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_edge_var_neg_term.png
-[scg_edge_const_fuz_term]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_edge_const_fuz_term.png
-[scg_edge_var_fuz_term]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_edge_var_fuz_term.png
+[scg_edge_const_pos_temp]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_edge_const_pos_temp.png
+[scg_edge_var_pos_temp]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_edge_var_pos_temp.png
+[scg_edge_const_neg_temp]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_edge_const_neg_temp.png
+[scg_edge_var_neg_temp]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_edge_var_neg_temp.png
+[scg_edge_const_fuz_temp]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_edge_const_fuz_temp.png
+[scg_edge_var_fuz_temp]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_edge_var_fuz_temp.png
 
 [scg_node]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_node.png
 [scg_node_const]: https://github.com/Historicteam/SctpClient/wiki/images/scg/scg_node_const.png
